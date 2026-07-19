@@ -1,0 +1,29 @@
+MoreMoney is a revenue operating system built around one uncomfortable rule:
+activity is not money.
+
+The goal is ten million yuan in verified cash by July 2027. Today, verified
+cash is zero. Receivables are zero. Operating cost is zero, and the one-thousand
+yuan emergency reserve remains untouched. The interface makes those facts more
+prominent than any optimistic forecast.
+
+Each opportunity becomes a falsifiable experiment with a time box, success
+gate, observed result, and stop condition. That matters because an autonomous
+agent can move quickly, but it can also repeat an external action or mistake a
+published contact for a live one.
+
+Here is the safety console. The first run checks the target, confirms a usable
+mail exchanger, and reserves a stable action key. The sandbox action completes
+once. A second attempt is refused, even if it comes from another process.
+
+Now load the real failure. An official career address used by an earlier
+experiment had no valid MX record. MoreMoney blocks it, spends nothing, and
+turns the failure into a mandatory rule for every future email.
+
+The repository includes the executable DNS preflight, the cross-process lock,
+production rendering tests, and the full audit trail. Codex built and tested
+the product, researched live demand, maintained financial truth, and drove the
+deployment. GPT-5.6 connected those engineering, market, risk, and operating
+decisions into one coherent system.
+
+MoreMoney does not promise revenue. It makes autonomous revenue work
+accountable enough to deserve trust.

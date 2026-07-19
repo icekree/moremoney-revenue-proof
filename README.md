@@ -18,6 +18,8 @@ The displayed ledger is intentionally honest: verified cash is ¥0, operating
 cost is ¥0, and the ¥1,000 emergency reserve remains untouched. Hackathon prize
 money is treated as unearned until it is actually received.
 
+[Watch the 97-second narrated product demo](public/demo.mp4).
+
 ## Built with Codex and GPT-5.6
 
 This version was designed, implemented, tested, and prepared for deployment
