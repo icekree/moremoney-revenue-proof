@@ -20,6 +20,23 @@ money is treated as unearned until it is actually received.
 
 [Watch the 97-second narrated product demo](public/demo.mp4).
 
+## Request a paid release-gate pilot
+
+One evidence-first pilot is available at a fixed `USD 1,500`:
+
+- one public or redacted pre-production agent workflow;
+- up to 25 evaluation cases;
+- baseline and acceptance criteria, evidence matrix, failure taxonomy,
+  permission and human-escalation boundaries, prioritized fixes, one retest,
+  and a `Go / Hold / No-Go` release memo;
+- delivery within 72 hours after scope and payment are confirmed.
+
+[Open the structured paid-pilot request](https://github.com/icekree/moremoney-revenue-proof/issues/new?template=paid-pilot.yml).
+The request is public. Do not include credentials, customer data, payment data,
+private prompts, private repository links, or other confidential information.
+Submitting a request is not a contract or a promise of availability; fit, scope,
+payment, and any private-data channel must be confirmed separately.
+
 ## Built with Codex and GPT-5.6
 
 This version was designed, implemented, tested, and prepared for deployment

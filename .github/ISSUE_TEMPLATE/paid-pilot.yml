@@ -1,0 +1,60 @@
+name: Paid release-gate pilot
+description: Request a fixed USD 1,500 evidence-first review of one redacted pre-production agent workflow.
+title: "[Paid pilot] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a **public** issue. Do not include credentials, customer or personal data, payment information, private prompts, private repository links, unknown attachments, or other confidential information.
+
+        The fixed scope is **USD 1,500**, one public or redacted pre-production agent workflow, up to 25 evaluation cases, and delivery within 72 hours after scope and payment are confirmed. Opening this issue is not a contract or a promise of availability.
+
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Scope and safety acknowledgement
+      options:
+        - label: I understand that the fixed pilot price is USD 1,500.
+          required: true
+        - label: I can describe the workflow without credentials, personal data, customer data, payment data, or other secrets.
+          required: true
+        - label: I understand that this is a pre-production release gate, not penetration testing, compliance certification, a zero-failure guarantee, or a revenue guarantee.
+          required: true
+
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Redacted workflow
+      description: Describe one agent workflow using only public or safely redacted information.
+      placeholder: Trigger → tools/actions → expected outcome → human approval or escalation point
+    validations:
+      required: true
+
+  - type: textarea
+    id: failure
+    attributes:
+      label: Failure or release concern
+      description: What observed failure or release decision should this pilot resolve?
+      placeholder: Include one concrete example and its business impact, without private data.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Current acceptance signal
+      description: What measurable outcome would support Go, Hold, or No-Go?
+      placeholder: For example, task success, false-action rate, escalation accuracy, latency, or recovery behavior.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: timing
+    attributes:
+      label: Desired start
+      options:
+        - Within 7 days
+        - Within 14 days
+        - Later than 14 days
+    validations:
+      required: true
