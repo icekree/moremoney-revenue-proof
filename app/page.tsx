@@ -30,7 +30,7 @@ const experiments = [
     state: "BUILDING",
     stateClass: "building",
     gate: "Eligible submission by deadline",
-    actual: "Product live · prize unearned",
+    actual: "Build verified · prize unearned",
   },
 ];
 
